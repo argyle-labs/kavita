@@ -1,6 +1,7 @@
 [package]
 name = "kavita"
 version = "0.1.0"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 edition = "2021"
 description = "Manga/ebook/comics server — orca service-backend"
 
