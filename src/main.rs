@@ -13,5 +13,5 @@ fn main() -> plugin_toolkit::anyhow::Result<()> {
     Plugin::named("kavita")
         .version(env!("CARGO_PKG_VERSION"))
         .service(KavitaBackend::new("kavita"))
-        .serve(&plugin_toolkit::tool_registry::INVENTORY_DISPATCHER)
+        .serve()
 }
