@@ -11,7 +11,6 @@ use plugin_toolkit::plugin::Plugin;
 
 fn main() -> plugin_toolkit::anyhow::Result<()> {
     Plugin::named("kavita")
-        .version(env!("CARGO_PKG_VERSION"))
         .service(KavitaBackend::new("kavita"))
         .serve()
 }
